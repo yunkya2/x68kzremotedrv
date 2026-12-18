@@ -1,5 +1,8 @@
 # x68kzremotedrv - X68000Z Remote Drive service with Raspberry Pi Pico W
 
+※ 後継アプリケーションとして「[めもりんく君Z](https://github.com/yunkya2/x68kzmemolink)」を公開しています。
+新たにPico Wを用いたネットワーク接続やMimic X-app連携機能等に対応しています。
+
 ## 概要
 
 [X68000Z](https://www.zuiki.co.jp/x68000z/) の ver.1.3.1 エミュレータでサポートされた Pseudo SCSI 機能を用いて、ネットワーク上の Windows PC 内のファイルを SCSI ディスクイメージやリモートドライブとして利用します。
@@ -14,8 +17,6 @@ Windows PC 内の特定のフォルダ以下のファイルをリモートドラ
 PC 上のファイルを直接 X68000Z から利用できます。HUMAN.SYS や CONFIG.SYS など、起動に必要なファイルがあればリモートドライブからの起動も可能です。
 
 更に、X68000Z の起動時に時刻を Windows PC の時刻に合わせる機能を追加しました。
-
-(従来 x68kzrmthds として公開していたアプリを、リモートドライブ対応に伴い名称を変更しました)
 
 ## 必要なもの
 
