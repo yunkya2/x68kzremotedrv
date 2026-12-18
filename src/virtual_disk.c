@@ -422,8 +422,8 @@ int vd_read_block(uint32_t lba, uint8_t *buf)
                 memcpy(buf, hdsboot, sizeof(hdsboot));
                 return 0;
             }
-            if (lba == 0x20 || lba == 0x21) {
-                lba -= 0x20 - 2;
+            if (lba == 0x3e || lba == 0x3f) {
+                lba -= 0x3e - 2;
             }
             if (hds_cache_read(diskinfo[id].smb2, diskinfo[id].sfh, lba, buf) < 0)
                 return -1;

@@ -48,8 +48,8 @@ load1stboot:
     jmp     0x2400.w
 
 load1stboot_main:
-    moveq.l #(0x4000/512),%d2   /* original SCSI HDD 1st boot */
-    moveq.l #1,%d3
+    moveq.l #(0x7c00/512),%d2   /* original SCSI HDD 1st boot */
+    moveq.l #2,%d3
     moveq.l #1,%d5
     movea.w #0x2000.w,%a1
     move.l  #0xf5,%d0           /* SCSIDRV */
